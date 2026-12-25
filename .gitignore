@@ -1,0 +1,33 @@
+# Excel reports
+*.xlsx
+*.xls
+
+# Word reports
+*.docx
+*.doc
+
+# Screenshots
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# Automation output folders
+Picking_v*/
+Inventory_v*/
+KCC_v*/
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code settings
+.vscode/
+
+# Generated JSON files
+dashboard_structure.json
+filter_data.json
